@@ -14,9 +14,9 @@
 
 ## 👋 About This Portfolio
 
-My name is **Tamia Williams**. I am a CySA+ and PenTest+ certified cybersecurity professional with a Master of Science in Cybersecurity and Information Assurance, actively pursuing roles in GRC, risk management, compliance, and AI governance.
+My name is **Tamia Williams**. I am a cybersecurity practitioner focused on governance, risk management, and compliance (GRC), with hands-on experience supporting small business security initiatives. I hold CompTIA CySA+, CompTIA PenTest+, and ISC2 CC certifications and am completing my M.S. in Cybersecurity and Information Assurance, expected January 2027.
 
-This repository contains completed GRC case studies demonstrating my ability to assess security environments, identify control gaps, apply federal and industry frameworks, and produce professional remediation documentation — the kind of work GRC analysts deliver during audits, compliance reviews, risk assessments, and AI governance engagements.
+This portfolio showcases simulated case studies demonstrating security control assessments, risk analysis, compliance documentation, remediation planning, and AI governance.
 
 **Certifications:** ISC² Certified in Cybersecurity (CC) | CompTIA CySA+ | CompTIA PenTest+
 
