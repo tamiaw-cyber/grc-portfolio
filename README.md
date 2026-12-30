@@ -33,7 +33,7 @@ This portfolio showcases simulated case studies demonstrating security control a
 | 01 | Healthcare Security Evaluation & Remediation | NIST SP 800-53, FISMA, PCI DSS | [📄 View PDF](GRC_Portfolio_Security_Evaluation_Report.pdf) |
 | 02 | Network Merger & Secure Design Plan | NIST SP 800-53, HIPAA, GDPR | [📄 View PDF](GRC_Portfolio_Network_Merger_Security_Plan.pdf) |
 | 03 | Penetration Test Engagement Plan Review | NIST SP 800-115, HIPAA, PTES | [📄 View PDF](GRC_Portfolio_PenTest_Engagement_Review.pdf) |
-| 04 | AI Governance Risk Assessment | NIST AI RMF, NYC LL144, EEOC | [📄 View PDF](GRC_Portfolio_AI_Risk_Assessment.pdf) |
+| 04 | AI Governance Risk Assessment | NIST AI RMF, NYC LL144, EEOC | [📄 View PDF](GRC_Portfolio_AI_Risk_Assessment%20%281%29.pdf) |
 
 ---
 
@@ -151,7 +151,7 @@ An HR technology company is deploying an AI-powered resume screening tool that a
 ### Deliverables
 | File | |
 |------|-|
-| [GRC_Portfolio_AI_Risk_Assessment.pdf](GRC_Portfolio_AI_Risk_Assessment.pdf) | 📄 View in browser |
+| [GRC_Portfolio_AI_Risk_Assessment.pdf](GRC_Portfolio_AI_Risk_Assessment%20%281%29.pdf) | 📄 View in browser |
 | [GRC_Portfolio_AI_Risk_Assessment.docx](GRC_Portfolio_AI_Risk_Assessment.docx) | ⬇️ Download Word version |
 
 ### What This Demonstrates
