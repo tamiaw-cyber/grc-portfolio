@@ -171,7 +171,7 @@ An HR technology company is deploying an AI-powered resume screening tool that a
 |----|----------|------|-------|---------|
 | AIR-001 | Bias & Fairness | Algorithmic bias producing disparate outcomes for protected classes | 20 — Critical | 🔴 Immediate |
 | AIR-008 | Legal & Regulatory | Non-compliant with NYC Local Law 144 bias audit requirements | 20 — Critical | 🔴 Immediate |
-| AIR-003 | Data Privacy | Candidate PII processed without consent or retention controls | 15 — Critical | 🔴 Immediate |
+| AIR-003 | Data Privacy | Candidate PII processed without consent or retention controls | 15 – High | 🔴 Immediate |
 | AIR-002 | Transparency | No explainability mechanism for AI rejection decisions | 16 — High | 🟠 30-60 days |
 | AIR-005 | Accountability | No human oversight or appeal process for AI decisions | 12 — High | 🟠 30-60 days |
 | AIR-007 | Third-Party Risk | AI vendor lacks contractual governance or audit rights | 12 — High | 🟠 30-60 days |
