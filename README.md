@@ -51,7 +51,7 @@ A mid-size healthcare organization engaged an external security consulting firm 
 
 ### What This Demonstrates
 - Applied a 5×5 Likelihood × Impact risk scoring matrix to 7 identified findings
-- Evaluated controls against NIST SP 800-53 Rev. 5 across six control families (AC, CA, IA, RA, SI)
+- Evaluated controls against NIST SP 800-53 Rev. 5 across five control families (AC, CA, IA, RA, SI)
 - Used standard assessment language: *Other Than Satisfied / Satisfied / Not Applicable*
 - Developed a structured POA&M with ownership, target dates, and resource requirements
 - Authored a PCI DSS v4.0–aligned Point-of-Sale Security Policy (Requirements 1, 2, 5, 7, 8)
